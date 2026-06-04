@@ -1,0 +1,1 @@
+Driver drowsiness represents a significant public safety concern, contributing to approximately 100,000 police-reported crashes annually in the United States, resulting in over 1,550 fatalities and 71,000 injuries. These statistics likely underestimate the true impact, as drowsiness is difficult to determine post-accident.
